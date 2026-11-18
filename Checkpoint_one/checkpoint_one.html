@@ -125,6 +125,31 @@ throughout the site.
   Also after adding the initial logo href link to the main html file, I forgot to add 2 periods & a forward slash to signal the webpage to retrieve the subfolder. I think adding the logo at the top of the 
   webpage, directly above the main navigation adds a nice touch to the website’s cohesion.
 </p>
+
+<h1> 11-17-2026 Responsive Point of Entry</h1>
+<p>
+I chose breakpoints at 600px and 992px. 
+<br>
+<br>
+<img src="img/375.png" alt="Landing page at 375px wide: phone layout with the navigation links stacked in a column.">
+<br>
+At 600px, my navigation links fit side by side, so the nav switches from a stacked column to a wrapping row, the heading grows, and the logo enlarges. 
+<br>
+<br>
+<img src="img/768.png" alt="Landing page at 768px wide: tablet layout with the navigation links in a centered row and a larger heading.">
+<br>
+At 992px, paragraph 
+lines became too long to read comfortably, so I narrowed the text to 50%, left-aligned it, and scaled up the heading and logo.
+<br>
+<br>
+While testing, I discovered my original media queries did nothing: they lacked braces and targeted classes my HTML never used. 
+I also had two body tags and invalid negative padding. I rewrote the CSS mobile-first and cleaned up the HTML.
+<br>
+<br>
+Still needs work: making other pages responsive and testing on a phone.
+<br>
+<br>
+</p>
 </body>
 </main>
 </html>

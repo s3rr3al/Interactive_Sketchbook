@@ -11,12 +11,60 @@ for now, you can leave these alone */
 go ahead and play with these, can you get the colors to change? What do you notice?
  */
 
-body {
+ html{
+  font-size: 16px;
+  font-family: 'Lexend Deca', sans-serif;
+  color: #1C1612;
+  background-color: #00B4C4;
+ }
 
-    color: #26241C;
-    background-color: #00B4C4;
-    font-family: 'Lexend Deca', sans-serif;
-    }
+ @media (min-width:600px){
+img { max-width: 100%; height: auto; }   
+
+nav ul {
+  flex-direction: column;     
+  align-items: center;
+  gap: 12px;
+  list-style-type: none;
+}
+
+h1 { font-size: 1.5rem; }
+
+p {
+  width: 90%;                 
+  margin: 0 auto;
+  display: block;
+  line-height: 1.6;
+}
+
+.horizon hr { width: 80%; }
+
+
+@media (min-width: 600px) {
+  nav ul {
+    flex-direction: row;      
+    flex-wrap: wrap;          
+    justify-content: center;
+    gap: 30px;
+  }
+  h1 { font-size: 2rem; }
+  p  { width: 75%; }
+  .logo { width: 100px; }
+}
+
+
+@media (min-width: 992px) {
+  h1 { font-size: 2.75rem; }
+  p  { width: 50%; text-align: left; }  
+  .logo { width: 120px; }
+  
+}
+ }
+
+body {
+    width: 100%;
+    min-height: 100vh;
+  }
 
     .site-header {
   display: flex;
@@ -71,11 +119,6 @@ h1 {
 
 p {
   text-align: center;
-	text-justify: inter-word;
-  width: 50%;
-	padding: -10%;
-	display: flex;
-  margin-left: 25%;
 }
 
 footer {
@@ -89,4 +132,9 @@ footer {
   color: #ddff00;
 }
 
+
+
+
+
+}
 

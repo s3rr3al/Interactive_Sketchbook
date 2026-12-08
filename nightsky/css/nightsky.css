@@ -116,18 +116,15 @@ transform: skew(36deg, 18deg);
 rotate: 250deg;
 }
 
-/* .circle:hover {
-  box-shadow: ;
-} */
-
 .circle:hover {
   box-shadow: -1em 0 0.1em  red,
   -2em 0 0.2em blue;
 }
 
 body {
+
   padding: 90px;
-  color: yellowgreen;
+  color: whitesmoke;
   min-height: 100vh;
 }
 
@@ -152,6 +149,37 @@ body {
   background-color: #00B4C4;
   border-radius: 12px;
   z-index: -1;
+}
+
+/* stop the shared style.css from laying this page out in columns */
+body {
+  display: block;
+}
+
+.reflection {
+  display: block;
+  column-count: 1;
+  max-width: 760px;
+  margin: 60px auto 0;
+  text-align: center;
+}
+
+.reflection hr {
+  margin-bottom: 32px;
+}
+
+.reflection h2 {
+  margin-bottom: 20px;
+}
+
+.reflection p {
+  width: 100%;          
+  max-width: 100%;
+  margin: 0;            
+  padding: 0;           
+  text-align: left;
+  line-height: 1.6;
+}
 
 
 

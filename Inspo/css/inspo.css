@@ -92,3 +92,77 @@ img {
   object-fit: cover;     
   margin: 0 auto;       
 }
+
+.img-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.img-row img {
+  flex: 1 1 300px;
+  width: auto;        /* overrides the 500px width from your img rule */
+  max-width: 500px;
+  margin: 0;          /* overrides margin: 0 auto so they sit side by side */
+}
+
+
+.artist-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;                  /* space between columns */
+  max-width: 1200px;
+  margin: 40px auto;          /* centers the row in the window */
+  padding: 0 40px;            /* same space on the left and right edges */
+}
+
+.artist {
+  flex: 1 1 280px;
+  max-width: 340px;           /* all three columns stay the same width */
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.artist img {
+  width: 100%;                /* image fills its column exactly */
+  max-width: 100%;
+  margin: 0;
+}
+
+.artist p {
+  width: 100%;                /* text lines up with the image edges */
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- divider + reflection ---- */
+hr {
+  max-width: 1120px;
+  margin: 40px auto;
+}
+
+.reflection {
+  max-width: 760px;
+  margin: 0 auto 60px;        /* centers the block */
+  padding: 0 40px;
+  text-align: center;         /* centers the heading */
+}
+
+.reflection h4 {
+  margin-bottom: 20px;
+}
+
+.reflection p {
+  padding: 0;
+  text-align: left;           /* long paragraphs are easier to read left-aligned */
+}
+

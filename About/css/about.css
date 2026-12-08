@@ -19,7 +19,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
 
     .logo {
   display: block;
-  width: 80px;               /* adjust to taste */
+  width: 80px;               
   height: auto;
   transition: transform 0.8s ease-in-out;
 }
@@ -36,7 +36,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
 
 
  nav ul {
-  font-family: Lexend Deca', sans-serif;
+  font-family: 'Lexend Deca', sans-serif;
   list-style-type: disc;
   display: flex;
   justify-content: center;
@@ -80,3 +80,53 @@ p {
     margin: 0 auto 1.5em;    
     padding: 0 24px;         
     line-height: 1.6;
+}
+
+main {
+  padding: 40px 0;
+}
+
+main h1 {
+  margin-bottom: 24px;
+}
+
+
+.bio-row {
+  display: flex;
+  flex-wrap: wrap;            
+  justify-content: center;
+  align-items: flex-start;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding: 0 40px;            
+}
+
+.bio-row p {
+  flex: 1 1 400px;           
+  min-width: 0;
+  max-width: none;            
+  margin: 0;
+  padding: 0;
+}
+
+
+.reflection {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 40px 60px;
+  text-align: center;
+}
+
+.reflection hr {
+  margin-bottom: 32px;
+}
+
+.reflection h4 {
+  margin-bottom: 20px;
+}
+
+.reflection p {
+  padding: 0;
+  text-align: left;
+}

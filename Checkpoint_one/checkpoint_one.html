@@ -180,8 +180,86 @@ Still needs work: making other pages responsive and testing on a phone.
   out to both ends of the link. 
 </p>
 
-<img src="img/i_nav.png" alt="a screenshot of the nav menu in a column at phone breakpoint.">
+<img src="img/i_nav.png" alt="a screenshot of the nav menu with an interactive design.">
 
+<h1>12-09-2026 Final Checkpoint Self-Assessment</h1>
+
+<h2>My Strongest Area</h2>
+<p>
+  I think my strongest area is Interaction + CSS Development. Early in the semester I added my logo to the top of every main page with a 360 degree rotation on hover,
+  and I made sure to include a reduced motion option so the animation doesn't affect users who turn motion off. For the final, I built on that idea by adding a sliding
+  underline to the navigation links that spreads from the center out to both ends of the link, and stays underlined on whatever page the user is currently on.
+  Using the same two interactions on the Home, About, Inspo, and Sketchbook pages turned them into a system instead of a one-time demo. My 12-09 Interactive Addition
+  entry shows the nav before and after the underline was added.
+</p>
+
+<h2>My Weakest or Most Unresolved Area</h2>
+<p>
+  The area that still feels least resolved is my responsive design at phone widths. I documented finding the media query that was blocking my phone styles, but the nav on my
+  home page still stays in a row instead of stacking into a column under 600px. My project pages also still look like separate assignments, because I kept their original
+  styling, and my home page is pretty minimal compared to the About and Inspo pages. If I had more time, I would finish the phone layout, bring the project pages into the same
+  visual system, and finally create the drop down pancake stack menu I've wanted since my 09-30 entry.
+</p>
+
+<h2>What Changed Most</h2>
+<p>
+  What changed most was my ability to troubleshoot. At the beginning of the semester, a broken layout would make me anxious and I would change random things until something worked.
+  Now I look for the cause first. When my phone breakpoint wasn't working, I traced it to my media queries being nested inside another media query. When the Process Reflection
+  ended up on the same row as my three inspirations, I traced it back to a closing div tag in the wrong place. When the images in my newest entry were missing their white border,
+  I realized they were outside the main tag. I understand now that most of my bugs come from structure: where a tag opens and closes, where a rule sits in the CSS, and which
+  file path the browser is actually looking for.
+</p>
+
+<h2>Grading My Own Work</h2>
+
+<h3>Responsive Design + Functionality: 19 / 25</h3>
+<p>
+  My index page has breakpoints at 600px and 992px that change the layout. At 600px the logo grows and the paragraph narrows, and at 992px the heading and logo scale up again
+  and the paragraph narrows to 50% and left aligns so the lines stay comfortable to read. There is no horizontal overflow at phone, tablet, or desktop widths. My 11-17 entry
+  documents testing at 375px and 768px. I'm taking off six points because the nav still doesn't stack into a column at phone widths, and only the index page has its own breakpoints.
+</p>
+
+<h3>Cohesion + Visual Design: 18 / 20</h3>
+<p>
+  My main pages share the same teal background, logo, Lexend Deca typography, and navigation, so they feel intentionally connected. The Inspo page now shows all three inspirations
+  in equal columns with matching square images, the About page splits my bio into two columns under the video, and the images on my Sketchbook page have a white frame and shadow
+  so they stand out from the background. I'm taking off two points because my project pages don't match this system yet.
+</p>
+
+<h3>Interaction + CSS Development: 14 / 15</h3>
+<p>
+  I'm using :hover, transform, and transition on both the logo and the navigation, and I repeated both treatments across all four main pages. I used positioning intentionally in
+  the Night Sky and Positioning Lab projects, and to anchor the nav underline to each link. Flexbox holds together my nav, the Inspo columns, and the About layout. Compared to my
+  first CSS Basics page, where I was only changing colors, my CSS shows real growth. I'm leaving one point because I could have pushed the interaction further, for example on the
+  images or the Sketchbook links.
+</p>
+
+<h3>Navigation + Site Structure: 13 / 15</h3>
+<p>
+  Every main page has the same four links, with the current page underlined, so the user always knows where they are. The Sketchbook page works as local navigation for all eight
+  projects, and I added links back to the Sketchbook on the Box Model and Mid-Century Modern pages, which used to be dead ends. I fixed logo links on the Inspo and Sketchbook pages
+  that pointed to the wrong file path, after learning that pages inside a folder need ../ to reach the home page. I'm taking off two points because the CSS Basics pages still
+  only link back to Home, and the link from Page Two back to page one is broken.
+</p>
+
+<h3>Process Documentation: 13 / 15</h3>
+<p>
+  My Sketchbook has ten entries, including six dated Checkpoint Two entries. They include before and after screenshots, responsive testing at 375px and 768px, broken layouts,
+  code problems, and how I solved them. They also include things that still didn't work, like the navigation I tried to add to the Positioning Lab. My entries show how the site
+  changed over time, not just the finished result. I'm taking off two points because I didn't document today's critique as its own entry, and a few of my earlier entries
+  describe changes without screenshots to prove them.
+</p>
+
+<h3>Final Checkpoint Self-Assessment: 10 / 10</h3>
+<p>
+  This assessment covers my strongest area, my weakest area, and what changed most. Each score is backed by specific evidence that can be checked on the live site.
+</p>
+
+<h3>Final Score: 87 / 100</h3>
+<p>
+  My site meets most of the rubric, and I've been honest about what's still unresolved. Looking back from my first entry to now, the biggest difference isn't how much I added,
+  it's that I understand why my site works and how to fix it when it doesn't.
+</p>
 
 </main>
 </body>

@@ -18,7 +18,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
   background-color: #00B4C4;
  }
 
- @media (min-width:600px){
+
 img { max-width: 100%; height: auto; }   
 
 nav ul {
@@ -59,7 +59,7 @@ p {
   .logo { width: 120px; }
   
 }
- }
+ 
 
 body {
     width: 100%;

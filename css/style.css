@@ -18,23 +18,48 @@ go ahead and play with these, can you get the colors to change? What do you noti
   background-color: #00B4C4;
  }
 
- img { max-width: 100%; height: auto; }
+ @media (min-width:600px){
+img { max-width: 100%; height: auto; }   
 
 nav ul {
-  flex-direction: column;
+  flex-direction: column;     
   align-items: center;
+  gap: 12px;
+  list-style-type: none;
 }
 
 h1 { font-size: 1.5rem; }
 
 p {
-  width: 90%;
+  width: 90%;                 
   margin: 0 auto;
   display: block;
   line-height: 1.6;
 }
 
 .horizon hr { width: 80%; }
+
+
+@media (min-width: 600px) {
+  nav ul {
+    flex-direction: row;      
+    flex-wrap: wrap;          
+    justify-content: center;
+    gap: 30px;
+  }
+  h1 { font-size: 2rem; }
+  p  { width: 75%; }
+  .logo { width: 100px; }
+}
+
+
+@media (min-width: 992px) {
+  h1 { font-size: 2.75rem; }
+  p  { width: 50%; text-align: left; }  
+  .logo { width: 120px; }
+  
+}
+ }
 
 body {
     width: 100%;
@@ -82,7 +107,7 @@ nav a {
 
 
 .landing nav a:link {
-  color: #ddff00;
+  color: #;
 }
 
 h1 {
@@ -104,7 +129,7 @@ footer {
 
 .site-link:link,
 .site-link:visited {
-  color: #ddff00;
+  color: darkblue;
 }
 
 @media (min-width: 600px) {
@@ -125,3 +150,43 @@ footer {
   .logo { width: 120px; }
 }
 
+/* ---------- Nav hover: sliding underline ---------- */
+nav a {
+  position: relative;              /* anchors the underline to each link */
+  padding-bottom: 4px;
+  transition: opacity 0.3s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;  /* matches the link color (white or yellow) */
+  transform: scaleX(0);            /* hidden: zero width */
+  transform-origin: center;
+  transition: transform 0.3s ease-in-out;
+}
+
+nav a:hover::after,
+nav a:focus-visible::after {
+  transform: scaleX(1);            /* grows out from the center */
+}
+
+nav a:hover {
+  opacity: 0.85;                   /* slight fade for extra feedback */
+}
+
+/* respect users who turn off animations */
+@media (prefers-reduced-motion: reduce) {
+  nav a,
+  nav a::after {
+    transition: none;
+  }
+}
+
+nav a[aria-current="page"]::after {
+  transform: scaleX(1);
+}

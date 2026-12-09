@@ -18,48 +18,23 @@ go ahead and play with these, can you get the colors to change? What do you noti
   background-color: #00B4C4;
  }
 
- @media (min-width:600px){
-img { max-width: 100%; height: auto; }   
+ img { max-width: 100%; height: auto; }
 
 nav ul {
-  flex-direction: column;     
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
-  list-style-type: none;
 }
 
 h1 { font-size: 1.5rem; }
 
 p {
-  width: 90%;                 
+  width: 90%;
   margin: 0 auto;
   display: block;
   line-height: 1.6;
 }
 
 .horizon hr { width: 80%; }
-
-
-@media (min-width: 600px) {
-  nav ul {
-    flex-direction: row;      
-    flex-wrap: wrap;          
-    justify-content: center;
-    gap: 30px;
-  }
-  h1 { font-size: 2rem; }
-  p  { width: 75%; }
-  .logo { width: 100px; }
-}
-
-
-@media (min-width: 992px) {
-  h1 { font-size: 2.75rem; }
-  p  { width: 50%; text-align: left; }  
-  .logo { width: 120px; }
-  
-}
- }
 
 body {
     width: 100%;
@@ -132,9 +107,21 @@ footer {
   color: #ddff00;
 }
 
+@media (min-width: 600px) {
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  h1 { font-size: 2rem; }
+  p  { width: 75%; }
+  .logo { width: 100px; }
+}
 
-
-
-
+@media (min-width: 992px) {
+  h1 { font-size: 2.75rem; }
+  p  { width: 50%; text-align: left; }
+  .logo { width: 120px; }
 }
 
